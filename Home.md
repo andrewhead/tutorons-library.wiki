@@ -56,3 +56,11 @@ This generalized library I've included is the `tutorons-library.js` compiled fro
 	    $(span).addClass(label);
 
 	};
+
+Expected HTML Output
+
+<div id="ex0">
+
+Lorem Ip<span class="testing-labeling">sum is simp</span>ly dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheeex containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+</div>
